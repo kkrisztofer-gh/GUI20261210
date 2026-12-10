@@ -16,10 +16,10 @@ namespace GUI20261210
             lstExpenses.Items.Clear();
             spent = 0;
             left = 0;
-            lblRemaining.Text = $"maradt: {left}";
-            lblSpent.Text = $"elköltve: {spent}";
+            lblRemaining.Text = $"maradt: {left} Ft";
+            lblSpent.Text = $"elköltve: {spent} Ft";
             lblCount.Text = $"kiadások száma: {lstExpenses.Items.Count}";
-            
+            lblFood.Text = $"Ebből étel: {spent} Ft";
         }
 
         private void BtnExit_Click(object? sender, EventArgs e)
