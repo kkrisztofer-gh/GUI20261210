@@ -30,22 +30,22 @@
         {
             nudBudget = new NumericUpDown();
             txtName = new TextBox();
-            comboBox1 = new ComboBox();
+            cmbCategory = new ComboBox();
             btnAdd = new Button();
             lstExpenses = new ListBox();
             lblCount = new Label();
             lblSpent = new Label();
             lblRemaining = new Label();
-            this.btnNewWeek = new Button();
+            btnNewWeek = new Button();
             btnExit = new Button();
             label4 = new Label();
             label5 = new Label();
             label6 = new Label();
             label7 = new Label();
             lblFood = new Label();
-            numericUpDown1 = new NumericUpDown();
+            nudAmount = new NumericUpDown();
             ((System.ComponentModel.ISupportInitialize)nudBudget).BeginInit();
-            ((System.ComponentModel.ISupportInitialize)numericUpDown1).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)nudAmount).BeginInit();
             SuspendLayout();
             // 
             // nudBudget
@@ -66,15 +66,15 @@
             txtName.Size = new Size(228, 23);
             txtName.TabIndex = 2;
             // 
-            // comboBox1
+            // cmbCategory
             // 
-            comboBox1.DropDownStyle = ComboBoxStyle.DropDownList;
-            comboBox1.FormattingEnabled = true;
-            comboBox1.Items.AddRange(new object[] { "étel", "közlekedés", "szórakozás", "egyéb" });
-            comboBox1.Location = new Point(139, 182);
-            comboBox1.Name = "comboBox1";
-            comboBox1.Size = new Size(228, 23);
-            comboBox1.TabIndex = 3;
+            cmbCategory.DropDownStyle = ComboBoxStyle.DropDownList;
+            cmbCategory.FormattingEnabled = true;
+            cmbCategory.Items.AddRange(new object[] { "étel", "közlekedés", "szórakozás", "egyéb" });
+            cmbCategory.Location = new Point(139, 182);
+            cmbCategory.Name = "cmbCategory";
+            cmbCategory.Size = new Size(228, 23);
+            cmbCategory.TabIndex = 3;
             // 
             // btnAdd
             // 
@@ -122,12 +122,12 @@
             // 
             // btnNewWeek
             // 
-            this.btnNewWeek.Location = new Point(72, 602);
-            this.btnNewWeek.Name = "btnNewWeek";
-            this.btnNewWeek.Size = new Size(75, 23);
-            this.btnNewWeek.TabIndex = 9;
-            this.btnNewWeek.Text = "Új hét";
-            this.btnNewWeek.UseVisualStyleBackColor = true;
+            btnNewWeek.Location = new Point(72, 602);
+            btnNewWeek.Name = "btnNewWeek";
+            btnNewWeek.Size = new Size(75, 23);
+            btnNewWeek.TabIndex = 9;
+            btnNewWeek.Text = "Új hét";
+            btnNewWeek.UseVisualStyleBackColor = true;
             // 
             // btnExit
             // 
@@ -183,32 +183,36 @@
             lblFood.TabIndex = 15;
             lblFood.Text = "Ebből étel: 0 Ft";
             // 
-            // numericUpDown1
+            // nudAmount
             // 
-            numericUpDown1.Location = new Point(139, 135);
-            numericUpDown1.Name = "numericUpDown1";
-            numericUpDown1.Size = new Size(120, 23);
-            numericUpDown1.TabIndex = 16;
+            nudAmount.Increment = new decimal(new int[] { 10, 0, 0, 0 });
+            nudAmount.Location = new Point(139, 135);
+            nudAmount.Maximum = new decimal(new int[] { 50000, 0, 0, 0 });
+            nudAmount.Minimum = new decimal(new int[] { 1, 0, 0, 0 });
+            nudAmount.Name = "nudAmount";
+            nudAmount.Size = new Size(120, 23);
+            nudAmount.TabIndex = 16;
+            nudAmount.Value = new decimal(new int[] { 100, 0, 0, 0 });
             // 
             // FrmPocketMoney
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
             ClientSize = new Size(591, 725);
-            Controls.Add(numericUpDown1);
+            Controls.Add(nudAmount);
             Controls.Add(lblFood);
             Controls.Add(label7);
             Controls.Add(label6);
             Controls.Add(label5);
             Controls.Add(label4);
             Controls.Add(btnExit);
-            Controls.Add(this.btnNewWeek);
+            Controls.Add(btnNewWeek);
             Controls.Add(lblRemaining);
             Controls.Add(lblSpent);
             Controls.Add(lblCount);
             Controls.Add(lstExpenses);
             Controls.Add(btnAdd);
-            Controls.Add(comboBox1);
+            Controls.Add(cmbCategory);
             Controls.Add(txtName);
             Controls.Add(nudBudget);
             FormBorderStyle = FormBorderStyle.FixedSingle;
@@ -216,7 +220,7 @@
             Name = "FrmPocketMoney";
             Text = "FrmPocketMoney ";
             ((System.ComponentModel.ISupportInitialize)nudBudget).EndInit();
-            ((System.ComponentModel.ISupportInitialize)numericUpDown1).EndInit();
+            ((System.ComponentModel.ISupportInitialize)nudAmount).EndInit();
             ResumeLayout(false);
             PerformLayout();
         }
@@ -230,7 +234,7 @@
         private TextBox txtName;
         private NumericUpDown numericUpDown2;
         private TextBox textBox1;
-        private ComboBox comboBox1;
+        private ComboBox cmbCategory;
         private Button btnAdd;
         private Button button1;
         private ListBox lstExpenses;
@@ -248,6 +252,6 @@
         private Label label6;
         private Label label7;
         private Label lblFood;
-        private NumericUpDown numericUpDown1;
+        private NumericUpDown nudAmount;
     }
 }
