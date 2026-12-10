@@ -7,7 +7,6 @@ namespace GUI20261210
             InitializeComponent();
             
        }
-
         
     }
 }
